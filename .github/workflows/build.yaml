@@ -9,10 +9,15 @@ jobs:
       - name: Fetch repos & build
         working-directory: firmware
         run: |
+          . /opt/esp/idf/export.sh
           python3 ./fetch_repos.py
           idf.py set-target esp32s3
           idf.py build
       - uses: actions/upload-artifact@v4
         with:
           name: stackchan-firmware
-          path: firmware/build/*.bin
+          path: |
+            firmware/build/*.bin
+            firmware/build/bootloader/*.bin
+            firmware/build/partition_table/*.bin
+            firmware/build/flash_args
