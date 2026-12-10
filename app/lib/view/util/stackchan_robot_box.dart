@@ -307,7 +307,7 @@ class _StackchanRobotThreeState extends State<StackchanRobotJs> {
     paint.color = const ui.Color(0xB3000000);
     canvas.drawRect(ui.Rect.fromLTWH(0, 0, canvasWidth, canvasHeight), paint);
 
-    final eyeSize = canvasWidth / 10;
+    final eyeSize = canvasWidth / 5;
 
     // Draw a single eye
     void drawEye(ExpressionItem item, ui.Offset centerOffset) {
@@ -348,7 +348,7 @@ class _StackchanRobotThreeState extends State<StackchanRobotJs> {
       canvas.clipRect(clipRect);
 
       // Draw the white eye ellipse
-      paint.color = const ui.Color(0xFFFFFFFF);
+      paint.color = const ui.Color(0xFFFF0000);
       canvas.drawOval(eyeRect, paint);
 
       canvas.restore();
