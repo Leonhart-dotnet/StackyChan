@@ -22,7 +22,7 @@ DefaultMouth::DefaultMouth(lv_obj_t* parent, lv_color_t primaryColor, lv_color_t
     _mouth = std::make_unique<Container>(parent);
     _mouth->setAlign(LV_ALIGN_CENTER);
     _mouth->setBorderWidth(0);
-    _mouth->setBgColor(primaryColor);
+    _mouth->setBgColor(lv_color_hex(0xFF69B4));
     _mouth->removeFlag(LV_OBJ_FLAG_SCROLLABLE);
 
     setPosition(_position);
