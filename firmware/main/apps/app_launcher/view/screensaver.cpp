@@ -51,7 +51,7 @@ void Screensaver::onInit()
     _left_eye->removeFlag(LV_OBJ_FLAG_SCROLLABLE);
     _left_eye->setRadius(LV_RADIUS_CIRCLE);
     _left_eye->setBorderWidth(0);
-    _left_eye->setSize(6, 6);
+    _left_eye->setSize(8, 8);
 
     _right_eye = std::make_unique<Container>(_logo->get());
     _right_eye->align(LV_ALIGN_CENTER, 15, -3);

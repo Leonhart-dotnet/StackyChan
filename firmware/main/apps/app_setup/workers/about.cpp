@@ -55,7 +55,7 @@ public:
             _right_eye->removeFlag(LV_OBJ_FLAG_SCROLLABLE);
             _right_eye->setRadius(LV_RADIUS_CIRCLE);
             _right_eye->setBorderWidth(0);
-            _right_eye->setSize(6, 6);
+            _right_eye->setSize(10, 10);
 
             _mouth = std::make_unique<Container>(_logo->get());
             _mouth->align(LV_ALIGN_CENTER, 0, 5);

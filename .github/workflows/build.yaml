@@ -1,0 +1,18 @@
+name: Build StackChan Firmware
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: espressif/idf:v6.1.1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch repos & build
+        working-directory: firmware
+        run: |
+          python3 ./fetch_repos.py
+          idf.py set-target esp32s3
+          idf.py build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stackchan-firmware
+          path: firmware/build/*.bin
