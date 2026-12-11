@@ -82,7 +82,7 @@ void Hal::xiaozhi_mcp_init()
             int g = properties["green"].value<int>();
             int b = properties["blue"].value<int>();
 
-            mclog::tagInfo(_tag, "set_led_color: r={}, g={}, b={}", r, g, b);
+            mclog::tagInfo(_tag, "set_left_led_color: r={}, g={}, b={}", r, g, b);
 
             LvglLockGuard lock;
 
@@ -106,7 +106,7 @@ void Hal::xiaozhi_mcp_init()
             int g = properties["green"].value<int>();
             int b = properties["blue"].value<int>();
 
-            mclog::tagInfo(_tag, "set_led_color: r={}, g={}, b={}", r, g, b);
+            mclog::tagInfo(_tag, "set_right_led_color: r={}, g={}, b={}", r, g, b);
 
             LvglLockGuard lock;
 
@@ -116,9 +116,9 @@ void Hal::xiaozhi_mcp_init()
         });
         
         
-    mclog::tagInfo(_tag, "add robot.set_both_led_color tool");
+    mclog::tagInfo(_tag, "add robot.set_both_led_colors tool");
     mcp_server.AddTool(
-        "self.robot.set_both_led_color",
+        "self.robot.set_both_led_colors",
         "Set the color of the robot's INTERNAL onboard LED. This is NOT for room lights. "
         "Values: 0-168 (safe range). Red=168,0,0; Green=0,168,0; Blue=0,0,168; White=100,100,100; Off=0,0,0.",
         PropertyList({Property("red", kPropertyTypeInteger, 0, 0, 168),
@@ -129,7 +129,7 @@ void Hal::xiaozhi_mcp_init()
             int g = properties["green"].value<int>();
             int b = properties["blue"].value<int>();
 
-            mclog::tagInfo(_tag, "set_led_color: r={}, g={}, b={}", r, g, b);
+            mclog::tagInfo(_tag, "set_both_led_colors: r={}, g={}, b={}", r, g, b);
 
             LvglLockGuard lock;
 
