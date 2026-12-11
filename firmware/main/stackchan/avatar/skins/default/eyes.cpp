@@ -9,7 +9,7 @@ using namespace uitk;
 using namespace uitk::lvgl_cpp;
 using namespace stackchan::avatar;
 
-static const int _eye_size            = 16;
+static const int _eye_size            = 20;
 static const Vector2i _eye_pos        = Vector2i(-70, -16);
 static const Vector2i _eye_min_offset = Vector2i(-16, -16);
 static const Vector2i _eye_max_offset = Vector2i(16, 16);
@@ -118,6 +118,9 @@ void DefaultEyes::setEmotion(const Emotion& emotion)
         case Emotion::Sleepy:
             apply_style(35, -50);
             break;
+        case Emotion::Scared:
+            apply_style(35, 0);
+            break;
         default:
             break;
     }
@@ -141,4 +144,10 @@ void DefaultEyes::setSize(int size)
 
     // Force eyelid update
     setWeight(getWeight());
+}
+
+// Set eye color
+void DefaultEyes::setColor(lv_color_t color)
+{
+    _eye->setBgColor(color);
 }

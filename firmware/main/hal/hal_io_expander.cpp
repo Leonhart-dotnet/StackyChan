@@ -84,7 +84,29 @@ void Hal::refreshRgb()
 
 void Hal::showRgbColor(uint8_t r, uint8_t g, uint8_t b)
 {
+    setRgbColor(i, r, g, b);
+    refreshRgb();
+}
+
+void Hal::showBothRgbColor(uint8_t r, uint8_t g, uint8_t b)
+{
     for (int i = 0; i < 12; i++) {
+        setRgbColor(i, r, g, b);
+    }
+    refreshRgb();
+}
+
+void Hal::showLeftRgbColor(uint8_t r, uint8_t g, uint8_t b)
+{
+    for (int i = 0; i < 6; i++) {
+        setRgbColor(i, r, g, b);
+    }
+    refreshRgb();
+}
+
+void Hal::showRightRgbColor(uint8_t r, uint8_t g, uint8_t b)
+{
+    for (int i = 6; i < 6; i++) {
         setRgbColor(i, r, g, b);
     }
     refreshRgb();
