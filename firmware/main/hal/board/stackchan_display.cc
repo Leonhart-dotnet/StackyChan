@@ -507,7 +507,6 @@ void StackChanAvatarDisplay::SetStatus(const char* status)
 
         GetHAL().setRgbColor(6, 0, 50, 0);
         GetHAL().setRgbColor(6, 50, 50, 0);
-        GetHAL().rightEye().setColor(lv_color_hex(0xFF69B4));
         GetHAL().refreshRgb();
 
     } else if (strcmp(status, Lang::Strings::STANDBY) == 0) {
