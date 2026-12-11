@@ -50,9 +50,9 @@ void Hal::io_expander_init()
         _io_expander->setDriveMode(13, false);  // Push-pull
         _io_expander->setLedCount(12);
         vTaskDelay(pdMS_TO_TICKS(200));
-        GetHAL().showRgbColor(0, 0, 0);
+        GetHAL().showBothRgbColor(0, 0, 0);
         vTaskDelay(pdMS_TO_TICKS(50));
-        GetHAL().showRgbColor(0, 0, 0);
+        GetHAL().showBothRgbColor(0, 0, 0);
 
         mclog::tagInfo(_tag, "init done");
     }
