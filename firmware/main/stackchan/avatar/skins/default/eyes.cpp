@@ -146,8 +146,8 @@ void DefaultEyes::setSize(int size)
     setWeight(getWeight());
 }
 
-// Set eye color
-void DefaultEyes::setColor(lv_color_t color)
-{
-    _eye->setBgColor(color);
-}
+// // Set eye color
+// void DefaultEyes::setColor(lv_color_t color)
+// {
+//     _eye->setBgColor(color);
+// }
