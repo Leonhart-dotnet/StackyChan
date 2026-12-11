@@ -82,9 +82,9 @@ void Hal::refreshRgb()
     _io_expander->refreshLeds();
 }
 
-void Hal::showRgbColor(uint8_t r, uint8_t g, uint8_t b)
+void Hal::showRgbColor(uint8_t index, uint8_t r, uint8_t g, uint8_t b)
 {
-    setRgbColor(i, r, g, b);
+    setRgbColor(r, g, b);
     refreshRgb();
 }
 
