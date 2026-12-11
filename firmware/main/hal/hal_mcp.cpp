@@ -87,7 +87,6 @@ void Hal::xiaozhi_mcp_init()
             LvglLockGuard lock;
 
             GetStackChan().leftNeonLight().setColor(r, g, b);
-            GetStackChan().rightNeonLight().setColor(r, g, b);
 
             return true;
         });

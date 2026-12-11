@@ -505,8 +505,7 @@ void StackChanAvatarDisplay::SetStatus(const char* status)
             speaking_modifier_id_ = -1;
         }
 
-        GetHAL().setRgbColor(6, 0, 50, 0);
-        GetHAL().setRgbColor(6, 50, 50, 0);
+        GetHAL().setRgbColor(0, 0, 50, 0);
         GetHAL().refreshRgb();
 
     } else if (strcmp(status, Lang::Strings::STANDBY) == 0) {
