@@ -80,7 +80,7 @@ void NeonLight::setDuration(float durationSec)
 
 void LeftNeonLight::set_rgb_color_impl(uint8_t index, uint8_t r, uint8_t g, uint8_t b)
 {
-    GetHAL().setRgbColor(index, r, g, b);
+    GetHAL().showLeftRgbColor(r, g, b);
 }
 
 void LeftNeonLight::refresh_rgb_impl()
@@ -90,7 +90,7 @@ void LeftNeonLight::refresh_rgb_impl()
 
 void RightNeonLight::set_rgb_color_impl(uint8_t index, uint8_t r, uint8_t g, uint8_t b)
 {
-    GetHAL().setRgbColor(index + 6, r, g, b);
+    GetHAL().showRightRgbColor(r, g, b);
 }
 
 void RightNeonLight::refresh_rgb_impl()
