@@ -16,7 +16,7 @@ enum class Emotion {
     Sleepy,
     Curious,
     Surprised,
-    Fearful
+    Scared
 };
 
 }  // namespace stackchan::avatar

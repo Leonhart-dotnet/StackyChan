@@ -345,7 +345,7 @@ void StackChanAvatarDisplay::SetEmotion(const char* emotion)
         avatar.setEmotion(Emotion::Sad);
     } else if (strcmp(emotion, "crying") == 0) {
         avatar.setEmotion(Emotion::Sad);
-    } else if (strcmp(emotion, "fearful") == 0) {
+    } else if (strcmp(emotion, "scared") == 0) {
         avatar.setEmotion(Emotion::Scared);
     } else if (strcmp(emotion, "sleepy") == 0) {
         avatar.setEmotion(Emotion::Sleepy);
@@ -507,7 +507,7 @@ void StackChanAvatarDisplay::SetStatus(const char* status)
 
         GetHAL().setRgbColor(6, 0, 50, 0);
         GetHAL().setRgbColor(6, 50, 50, 0);
-        GETHAL().rightEye().setColor(lv_color_hex(0xFF69B4));
+        GetHAL().rightEye().setColor(lv_color_hex(0xFF69B4));
         GetHAL().refreshRgb();
 
     } else if (strcmp(status, Lang::Strings::STANDBY) == 0) {
