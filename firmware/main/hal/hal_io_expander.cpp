@@ -84,7 +84,7 @@ void Hal::refreshRgb()
 
 void Hal::showRgbColor(uint8_t index, uint8_t r, uint8_t g, uint8_t b)
 {
-    setRgbColor(r, g, b);
+    setRgbColor(index, r, g, b);
     refreshRgb();
 }
 

@@ -233,7 +233,7 @@ public:
 
     /* ----------------------------------- RGB ---------------------------------- */
     void setRgbColor(uint8_t index, uint8_t r, uint8_t g, uint8_t b);
-    void showRgbColor(uint8_t r, uint8_t g, uint8_t b);
+    void showRgbColor(uint8_t index, uint8_t r, uint8_t g, uint8_t b);
     void showBothRgbColor(uint8_t r, uint8_t g, uint8_t b);
     void showLeftRgbColor(uint8_t r, uint8_t g, uint8_t b);
     void showRightRgbColor(uint8_t r, uint8_t g, uint8_t b);
